@@ -5,14 +5,14 @@
   console.log(mytype);
 }
 /* left */
-fetch('/webRedesign-Lotteria/include/left.html')
+fetch('/project-lotteria/include/left.html')
   .then(response => response.text())
   .then(data => {
     document.querySelector('.left-include').innerHTML = data;
 
   });
 /* right */
-fetch('/webRedesign-Lotteria/include/right.html')
+fetch('/project-lotteria/include/right.html')
   .then(response => response.text())
   .then(data => {
     document.querySelector('.right-include').innerHTML = data;
@@ -20,7 +20,7 @@ fetch('/webRedesign-Lotteria/include/right.html')
 
 
 /* 헤더 불러오기 */
-fetch('/webRedesign-Lotteria/include/header.html')
+fetch('/project-lotteria/include/header.html')
   .then(response => response.text())
   .then(data => {
     document.querySelector('.header-include').innerHTML = data;
@@ -212,7 +212,7 @@ var swiper = new Swiper(".shorts-swiper", {
 });
 
 /* footer */
-fetch('/webRedesign-Lotteria/include/footer.html')
+fetch('/project-lotteria/include/footer.html')
   .then(response => response.text())
   .then(data => {
     document.querySelector('.footer-include').innerHTML = data;
@@ -226,7 +226,7 @@ fetch('/webRedesign-Lotteria/include/footer.html')
   });
 
 /* bottom */
-fetch('/webRedesign-Lotteria/include/bottom.html')
+fetch('/project-lotteria/include/bottom.html')
   .then(response => response.text())
   .then(data => {
     document.querySelector('.bottom-include').innerHTML = data;

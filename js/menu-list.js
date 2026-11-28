@@ -1083,27 +1083,27 @@ let drinkBtn = document.querySelectorAll(".card-wrap.drink .info-more-btn");
 // 클릭하면 그에 맞는 창으로 이동
 burgerBtn.forEach(btn=>{
   btn.addEventListener("click",()=>{
-    window.open("/webRedesign-Lotteria/pages/menu-burger01.html");
+    window.open("/project-lotteria/pages/menu-burger01.html");
   })
 })
 desertBtn.forEach(btn=>{
   btn.addEventListener("click",()=>{
-    window.open("/webRedesign-Lotteria/pages/menu-dessert01.html");
+    window.open("/project-lotteria/pages/menu-dessert01.html");
   })
 })
 chickenBtn.forEach(btn=>{
   btn.addEventListener("click",()=>{
-    window.open("/webRedesign-Lotteria/pages/menu-chicken01.html");
+    window.open("/project-lotteria/pages/menu-chicken01.html");
   })
 })
 drinkBtn.forEach(btn=>{
   btn.addEventListener("click",()=>{
-    window.open("/webRedesign-Lotteria/pages/menu-drink01.html");
+    window.open("/project-lotteria/pages/menu-drink01.html");
   })
 })
 iceshotBtn.forEach(btn=>{
   btn.addEventListener("click",()=>{
-    window.open("/webRedesign-Lotteria/pages/menu-iceShot01.html");
+    window.open("/project-lotteria/pages/menu-iceShot01.html");
   })
 })
 
@@ -1145,7 +1145,7 @@ window.addEventListener('DOMContentLoaded', () => {
 });
 
 /* footer */
-fetch('/webRedesign-Lotteria/include/footer.html')
+fetch('/project-lotteria/include/footer.html')
   .then(response => response.text())
   .then(data => {
     document.querySelector('.footer-include').innerHTML = data;
@@ -1159,7 +1159,7 @@ fetch('/webRedesign-Lotteria/include/footer.html')
   });
 
 /* bottom */
-fetch('/webRedesign-Lotteria/include/bottom.html')
+fetch('/project-lotteria/include/bottom.html')
   .then(response => response.text())
   .then(data => {
     document.querySelector('.bottom-include').innerHTML = data;
